@@ -62,7 +62,7 @@ p{max-width:68ch}
 .estrela svg{position:absolute;inset:0}
 .estrela span{position:relative;font:400 52px/1 Anton,Impact,sans-serif;color:var(--tinta);margin-top:14px}
 .indice{background:var(--tinta);color:#fff}
-.indice ol{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:0}
+.indice ol{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;padding:0}
 .indice li a{display:flex;gap:10px;align-items:baseline;color:#fff;text-decoration:none;padding:14px 12px 14px 0;min-height:var(--tap);font-size:14px;font-weight:600;border-top:1px solid #3a3a3a}
 .indice li a b{font:400 20px/1 Anton,Impact,sans-serif;color:var(--amarelo);min-width:28px}
 .indice li a:hover{color:var(--amarelo)}
@@ -183,6 +183,55 @@ th{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;background:var(-
 td a{font-weight:700}
 
 
+
+/* método */
+.link-metodo{margin-top:18px}
+.link-metodo a{color:#fff;font-weight:800;font-size:15px;letter-spacing:.4px;text-decoration:underline;text-decoration-color:var(--amarelo);text-decoration-thickness:3px;text-underline-offset:5px;display:inline-flex;align-items:center;min-height:var(--tap)}
+.numeros{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--tinta);color:#fff;margin:6px 0 8px}
+.numeros div{padding:22px 18px 22px;border-left:1px solid #3a3a3a}
+.numeros div:first-child{border-left:0}
+.numeros b{display:block;font:400 clamp(46px,5vw,68px)/1 Anton,Impact,sans-serif;color:var(--amarelo);margin-bottom:10px}
+.numeros span{font-size:14px;line-height:1.4;display:block}
+.trilho{list-style:none;counter-reset:e;position:relative;margin-top:8px}
+.trilho li{counter-increment:e;display:grid;grid-template-columns:56px 180px 1fr 1fr;gap:0 18px;align-items:start;padding:16px 0;border-top:1px solid var(--linha);position:relative}
+.trilho li::before{content:counter(e);width:44px;height:44px;border-radius:50%;background:var(--rosa);color:#fff;display:grid;place-items:center;font:400 22px/1 Anton,Impact,sans-serif;position:relative;z-index:1}
+.trilho li:not(:last-child)::after{content:"";position:absolute;left:21px;top:60px;bottom:-16px;width:3px;background:var(--rosa);opacity:.35}
+.trilho .et{font:400 26px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;padding-top:8px}
+.trilho .io{font-size:15px;padding-top:6px}
+.trilho .io i{font-style:normal;display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:3px 7px;margin-bottom:6px}
+.trilho .ent i{background:#fff;border:1px solid var(--tinta)}
+.trilho .sai i{background:var(--amarelo)}
+.trilho .sai{font-weight:600}
+.escolhas{background:#fff}
+.escolhas div.l{display:grid;grid-template-columns:1fr 1.6fr;gap:24px;padding:16px 20px;border-bottom:1px solid #e5e5e5}
+.escolhas div.l:last-child{border-bottom:0}
+.escolhas .cab-l{background:var(--tinta);color:#fff;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;padding:12px 20px!important}
+.escolhas .e{font-weight:800;font-size:16px}
+.escolhas .o{font-size:15px}
+.escolhas .o::before,.escolhas .e::before{display:none}
+.fora{font-size:15px;margin-top:14px;background:var(--rosa-claro);padding:14px 18px;max-width:none}
+.rigor{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+.rigor ul{list-style:none;background:#fff;padding:8px 22px}
+.rigor ul li{padding:12px 0;border-bottom:1px solid #eee;font-size:15px}
+.rigor ul li:last-child{border-bottom:0}
+.rigor ul li b{display:block;font-size:16px}
+.raso{background:var(--tinta);color:#fff;padding:20px 22px}
+.raso p{font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:13px;color:var(--amarelo);margin-bottom:8px}
+.raso ul{list-style:none;background:none;padding:0}
+.raso ul li{border-bottom:1px solid #3a3a3a;color:#eee;padding:10px 0}
+.refs{margin-top:30px;background:#fff;padding:0}
+.refs summary{cursor:pointer;list-style:none;padding:0 20px;min-height:52px;display:flex;align-items:center;gap:10px;font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:14px}
+.refs summary::-webkit-details-marker{display:none}
+.refs summary::before{content:"+";display:grid;place-items:center;width:28px;height:28px;background:var(--amarelo);font:400 22px/1 Anton,Impact,sans-serif}
+.refs[open] summary::before{content:"–"}
+.refs summary:focus-visible{outline:3px solid var(--rosa);outline-offset:-3px}
+.refs ol{font-size:14px;line-height:1.5;color:#333;padding:4px 20px 20px 44px;columns:2;column-gap:36px}
+.refs li{margin-bottom:6px;break-inside:avoid}
+@media (max-width:980px){.numeros{grid-template-columns:repeat(3,minmax(0,1fr))}.numeros div:nth-child(4){border-left:0}.numeros div:nth-child(n+4){border-top:1px solid #3a3a3a}
+ .trilho li{grid-template-columns:56px 1fr;gap:4px 14px}.trilho .io{grid-column:2}.trilho li:not(:last-child)::after{bottom:-16px}}
+@media (max-width:820px){.rigor{grid-template-columns:1fr}.escolhas div.l{grid-template-columns:1fr;gap:4px}.escolhas .cab-l{display:none!important}.refs ol{columns:1}}
+@media (max-width:560px){.numeros{grid-template-columns:repeat(2,minmax(0,1fr))}.numeros div{border-left:1px solid #3a3a3a!important;border-top:1px solid #3a3a3a}.numeros div:nth-child(odd){border-left:0!important}.numeros div:nth-child(-n+2){border-top:0}.numeros span{font-size:13px}.trilho li{grid-template-columns:48px 1fr}.trilho .et{font-size:22px}.refs ol{padding-left:36px}}
+
 /* currículo: moldura com rolagem interna (componente da biblioteca: moldura-rolagem) */
 .cv-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:40px;align-items:start}
 .mold{margin:0}
@@ -261,7 +310,7 @@ td a{font-weight:700}
   <div class="wrap">
     <p class="aviso"><b>Estudo para candidatura</b> · não é material oficial da Aliança</p>
     <nav aria-label="Seções">
-      <a href="#ideia">Ideia</a><a href="#montagem">Montagem</a><a href="#pecas">Peças</a><a href="#redes">Redes</a><a href="#identidade">Identidade</a><a href="#curriculo">Currículo</a><a href="#andre">Quem fez</a>
+      <a href="#ideia">Ideia</a><a href="#montagem">Montagem</a><a href="#pecas">Peças</a><a href="#redes">Redes</a><a href="#identidade">Identidade</a><a href="#metodo">Método</a><a href="#curriculo">Currículo</a><a href="#andre">Quem fez</a>
     </nav>
   </div>
 </div>
@@ -279,6 +328,7 @@ td a{font-weight:700}
         <a class="bt am" href="pdf/proposta-tenda-publicidade.pdf" download>Baixar a proposta <small>PDF</small></a>
         <a class="bt br" href="pdf/cv-andre-dib-de-seixas.pdf" download>Baixar o currículo <small>PDF</small></a>
       </div>
+      <p class="link-metodo"><a href="#metodo">Como este estudo foi feito ↓</a></p>
     </div>
     <div class="foto-abre">
       <img src="img/id/tenda-praca-IA.jpg" width="1440" height="1072" alt="Adultos diante de uma tenda rosa numa praça, olhando cartazes; uma pessoa fotografa com o celular. Imagem gerada por IA.">
@@ -297,8 +347,9 @@ td a{font-weight:700}
         <li><a href="#identidade"><b>05</b>Identidade</a></li>
         <li><a href="#arquivos"><b>06</b>Arquivos para replicar</a></li>
         <li><a href="#tdr"><b>07</b>O que o TDR pede e onde está</a></li>
-        <li><a href="#curriculo"><b>08</b>Currículo</a></li>
-        <li><a href="#andre"><b>09</b>Quem fez e contato</a></li>
+        <li><a href="#metodo"><b>08</b>Como este estudo foi feito</a></li>
+        <li><a href="#curriculo"><b>09</b>Currículo</a></li>
+        <li><a href="#andre"><b>10</b>Quem fez e contato</a></li>
       </ol>
     </div>
   </nav>
@@ -567,12 +618,81 @@ td a{font-weight:700}
   </div>
 </section>
 
-<!-- 08 CURRÍCULO -->
+<!-- 08 MÉTODO -->
+<section class="s" id="metodo">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">08 · Como este estudo foi feito</span>
+      <h2 class="anton">Antes da primeira carta, <span class="tj am">a pesquisa</span></h2>
+      <p>Antes de desenhar qualquer peça, li o que a Aliança já fez, o que a pesquisa sabe sobre publicidade de alimentos e conferi na fonte original cada número que entrou no material.</p>
+    </div>
+    <h3>A base, em números</h3>
+    <div class="numeros">
+      <div><b>9</b><span>vídeos da Aliança lidos pela transcrição automática</span></div>
+      <div><b>5</b><span>tendas anteriores comparadas, uma a uma</span></div>
+      <div><b>50+</b><span>fontes registradas, com data e uso; as da pesquisa de métodos, também com tipo e quanto foi lido</span></div>
+      <div><b>16</b><span>métodos e mecanismos avaliados, cada um com o limite e o grau de confiança</span></div>
+      <div><b>29</b><span>afirmações conferidas, a maioria na fonte original</span></div>
+      <div><b>3</b><span>números muito repetidos no tema que ficaram de fora: não estão na fonte que os cita</span></div>
+    </div>
+    <h3>O caminho, etapa por etapa</h3>
+    <p style="font-size:16px">O que cada etapa produziu é o que a seguinte usou.</p>
+    <ol class="trilho">
+<li><span class="et">Coleta</span><p class="io ent"><i>Entra</i><br>O termo de referência lido inteiro, 9 vídeos do canal, 11 páginas da web, o site e o Instagram.</p><p class="io sai"><i>Sai</i><br>Um índice de fontes, cada uma com data e o que dela se usa.</p></li>
+<li><span class="et">Diagnóstico</span><p class="io ent"><i>Entra</i><br>A coleta.</p><p class="io sai"><i>Sai</i><br>As cinco tendas comparadas (objeto, dinâmicas, gesto, quem conduz, como se replica), a pauta em aberto (ADI 7788, ECA Digital, revisão das normas da Anvisa) e um prognóstico com dois cenários.</p></li>
+<li><span class="et">Identidade atual</span><p class="io ent"><i>Entra</i><br>O site em duas larguras de tela, 8 imagens do Instagram, 2 vídeos vistos quadro a quadro e 4 posts sobre as tendas.</p><p class="io sai"><i>Sai</i><br>A assinatura visual da Aliança em 5 linhas e o que é fixo e o que varia numa tenda nova.</p></li>
+<li><span class="et">Métodos e casos</span><p class="io ent"><i>Entra</i><br>O que o diagnóstico pediu, com 27 fontes sobre educação, comunicação e mobilização e outras 12 sobre redes.</p><p class="io sai"><i>Sai</i><br>16 métodos e mecanismos com limite e grau de confiança, e os casos que ensinam algo à Tenda.</p></li>
+<li><span class="et">Síntese</span><p class="io ent"><i>Entra</i><br>Diagnóstico, identidade e métodos.</p><p class="io sai"><i>Sai</i><br>O conceito, os 10 princípios do desenho e a lista de peças da amostra.</p></li>
+<li><span class="et">Peças</span><p class="io ent"><i>Entra</i><br>Os princípios.</p><p class="io sai"><i>Sai</i><br>Identidade, painéis, cartas, guia, carrossel, vídeo, stories e proposta, com cada fato conferido de novo na lei ou na fonte (CDC, ECA Digital, OPA).</p></li>
+<li><span class="et">Revisão</span><p class="io ent"><i>Entra</i><br>As peças prontas.</p><p class="io sai"><i>Sai</i><br>Uma leitura independente, com o olhar de quem não fez o trabalho, como a comissão leria, com o termo de referência na mão. O que voltou foi corrigido.</p></li>
+    </ol>
+    <h3>De onde vem cada escolha da Tenda</h3>
+    <div class="escolhas">
+      <div class="l cab-l"><span>A escolha</span><span>De onde vem</span></div>
+<div class="l"><p class="e">Toda estação termina numa ação concreta.</p><p class="o">Uma revisão de 47 estudos achou só "algum apoio limitado" para a educação isolada (Chambers et al., 2015). No Chile, o efeito apareceu com a lei: a compra de bebidas com selo caiu 23,7% (Taillie et al., 2020). Mobilizar é convocar vontades para um propósito comum (Toro e Werneck, 1996); daí a conclusão do estudo: cada estação fecha com um pedido claro.</p></div>
+<div class="l"><p class="e">A Tenda se veste de anúncio para desmontá-lo.</p><p class="o">A campanha truth, nos EUA, trocou o "não fume" pela exposição do marketing da indústria (Farrelly et al., 2005). E o gesto das tendas da Rotulagem e da Felicidade.</p></div>
+<div class="l"><p class="e">O monitor pergunta, não dá aula.</p><p class="o">Círculo de cultura e palavras geradoras (Paulo Freire, 1967). Marco de Referência de Educação Alimentar e Nutricional (MDS, 2012).</p></div>
+<div class="l"><p class="e">Ironia com a indústria, cuidado com a pessoa.</p><p class="o">Guia Alimentar (Ministério da Saúde, 2014): a publicidade existe para vender, não para informar. E o tom acolhedor das tendas contínuas.</p></div>
+<div class="l"><p class="e">Núcleo fixo, módulo que troca.</p><p class="o">O diagnóstico da pauta: a ADI 7788 voltou ao relator sem acordo em 01/12/2026, e a Anvisa abriu a revisão das normas em agosto de 2026.</p></div>
+<div class="l"><p class="e">Uma estação com o celular da pessoa.</p><p class="o">Boas práticas de letramento midiático sobre publicidade de alimentos (Elliott et al., 2022), que o estudo resume em reconhecer a intenção do anúncio, investigar e fechar com uma ação. ECA Digital (Lei 15.211/2025).</p></div>
+<div class="l"><p class="e">Três durações e oficina na escola.</p><p class="o">Lições de mídia e alimentos testadas com 71 alunos em Calgary, num estudo piloto (Truman e Elliott, 2020). Photovoice (Wang e Burris, 1997).</p></div>
+<div class="l"><p class="e">Replicável de verdade.</p><p class="o">Critérios de tecnologia social: participação, apropriação, condições de multiplicação (ITS Brasil). O kit em caixa da Tenda da Água e os mais de 220 pedidos do manual da Comida de Criança.</p></div>
+<div class="l"><p class="e">Feita para gerar conteúdo, e medida.</p><p class="o">Prova social com rostos (Bond et al., 2012). Pedido concreto depois do gesto, e não "curta e compartilhe" (Kristofferson, White e Peloza, 2014). Emoção que se compartilha (Berger e Milkman, 2012). E o "Teste Cego" da própria Aliança, um filme de 31 segundos com mais de 4 milhões de visualizações.</p></div>
+    </div>
+    <p class="fora">Ficou de fora como estação fixa: o teatro-fórum (Augusto Boal), porque pede mediação treinada.</p>
+    <h3>Como conferi</h3>
+    <div class="rigor">
+      <ul>
+        <li><b>Na fonte original, não em quem a repete.</b>29 afirmações conferidas, a maioria na origem: leis, relatórios e artigos. Algumas no resumo do artigo ou em notícia oficial da decisão.</li>
+        <li><b>8 foram ajustadas.</b>A enquete do UNICEF diz que 75% dos jovens "viram anúncios", não que "sentiram pressão". A queda no Chile é efeito do pacote da lei, não só da regra de publicidade. A decisão do STJ de 2016 trata de publicidade com brinde.</li>
+        <li><b>3 ficaram de fora.</b>São números muito repetidos no tema que não aparecem na fonte que os cita.</li>
+        <li><b>Cada fonte tem ficha:</b>data e uso. As da pesquisa de métodos dizem também se são primárias, secundárias ou relato da própria campanha, e se foram lidas inteiras, em trecho ou só no resumo.</li>
+        <li><b>Sem marca real e sem dado pessoal.</b>O cereal Crocolá e o jacaré Crocolino foram inventados e buscados na web para garantir que não existem.</li>
+      </ul>
+      <div class="raso">
+        <p>O que ficou raso, dito com franqueza</p>
+        <ul>
+          <li>Os manuais das tendas anteriores ficam atrás de formulário, e o formato deles saiu dos vídeos.</li>
+          <li>Freire, Boal e Toro e Werneck foram lidos em trechos, não nas obras inteiras.</li>
+          <li>Não encontrei avaliação publicada de tenda ou ação itinerante sobre o tema, e por isso a proposta mede e não promete efeito.</li>
+          <li>Tradições africanas, sul-asiáticas e indígenas não foram cobertas.</li>
+          <li>Curtida e comentário não são alcance, e o alcance real dos posts só a Aliança vê no painel.</li>
+        </ul>
+      </div>
+    </div>
+    <details class="refs">
+      <summary>Referências principais (15)</summary>
+      <ol><li>Brasil. Ministério da Saúde. <i>Guia Alimentar para a População Brasileira</i>. 2ª ed., 2014.</li><li>Brasil. MDS. <i>Marco de Referência de Educação Alimentar e Nutricional para as Políticas Públicas</i>, 2012.</li><li>Freire, Paulo. <i>Educação como prática da liberdade</i>, 1967.</li><li>Toro, J. B.; Werneck, N. <i>Mobilização social</i>, 1996.</li><li>Wang, C.; Burris, M. A. Photovoice, 1997 (PubMed 9158980).</li><li>ITS Brasil. <i>Tecnologia Social</i> (itsbrasil.org.br).</li><li>Chambers et al. <i>Preventive Medicine</i>, 2015 (PubMed 25735606). Revisão sobre publicidade de alimentos para crianças.</li><li>Taillie et al. <i>PLOS Medicine</i>, 2020 (PubMed 32045424). Lei de rotulagem e publicidade do Chile.</li><li>Elliott et al. Food promotion and children's health: best practices for teaching and evaluating media literacy on food marketing. <i>Frontiers in Public Health</i>, 2022.</li><li>Truman, E.; Elliott, C. <i>Health Education Journal</i>, 79(4), 2020.</li><li>Farrelly et al. <i>American Journal of Public Health</i>, 95(3):425-31, 2005 (campanha truth).</li><li>Bond et al. <i>Nature</i>, 2012.</li><li>Kristofferson, K.; White, K.; Peloza, J. <i>Journal of Consumer Research</i>, 2014.</li><li>Berger, J.; Milkman, K. <i>Journal of Marketing Research</i>, 2012.</li><li>Brasil. Código de Defesa do Consumidor (Lei 8.078/1990), arts. 36 e 37; Resolução Conanda 163/2014; Lei 15.211/2025 (ECA Digital).</li></ol>
+    </details>
+  </div>
+</section>
+
+<!-- 09 CURRÍCULO -->
 <section class="s" id="curriculo">
   <div class="wrap cv-grid">
     <div>
       <div class="cab">
-        <span class="num">08 · Currículo</span>
+        <span class="num">09 · Currículo</span>
         <h2 class="anton">Quem fez <span class="tj am">este estudo</span></h2>
         <p>O currículo de André Dib de Seixas, para ler junto com a proposta: a trajetória ligada ao termo de referência, em duas páginas.</p>
       </div>
@@ -598,7 +718,7 @@ td a{font-weight:700}
 <section class="andre" id="andre">
   <div class="wrap">
     <div>
-      <span class="rot">09 · Quem fez</span>
+      <span class="rot">10 · Quem fez</span>
       <h2 class="anton"><span class="tj am">André Dib de Seixas</span></h2>
       <p>Sou publicitário formado pela ESPM e trabalho com comunicação, design e materiais educativos a serviço de educação e projetos sociais.</p>
       <p>No Piauí, fiz mediação, escuta ativa e pesquisa em escolas públicas, com jovens, pais e professores. Criei materiais educativos no Instituto TIM, no programa Potenciar e nas orientações de TCC da ESPM.</p>
