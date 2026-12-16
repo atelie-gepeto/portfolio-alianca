@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tenda da Publicidade de Alimentos · estudo para candidatura · André Dib de Seixas</title>
+<meta name="description" content="Estudo de uma Tenda da Publicidade de Alimentos feito por André Dib de Seixas para a candidatura à consultoria. Não é material oficial da Aliança.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --amarelo:#FADC26;--laranja:#F18D01;--limao:#AAC812;--offwhite:#F1F0ED;--tinta:#1D1D1D;--branco:#fff;
+  --rosa:#B5115F;--rosa-claro:#FFE9F2;--linha:#d9d7d2;--cinza:#4a4a4a;--tap:44px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--tinta);background:var(--offwhite);font-size:17px;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--rosa)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--tinta);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+p{max-width:68ch}
+.anton{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+.tj{display:inline;padding:.06em .2em .02em;box-decoration-break:clone;-webkit-box-decoration-break:clone;line-height:1.32}
+.tj.am{background:var(--amarelo);color:var(--tinta)}
+.tj.br{background:#fff;color:var(--tinta)}
+.tj.rs{background:var(--rosa);color:#fff}
+.rot{font-size:13px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700}
+
+/* barra fixa: aviso + menu */
+.barra{position:sticky;top:0;z-index:20;background:var(--tinta);color:#fff}
+.barra .wrap{display:flex;align-items:center;gap:14px;min-height:52px}
+.barra .aviso{font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:700;flex:1;line-height:1.3;padding:6px 0}
+.barra .aviso b{color:var(--amarelo);font-weight:700}
+.barra nav{display:flex;gap:2px;flex-wrap:nowrap}
+.barra nav a{color:#fff;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:0 9px;min-height:var(--tap);display:inline-flex;align-items:center}
+.barra nav a:hover{color:var(--amarelo)}
+@media (max-width:980px){.barra nav{display:none}}
+
+/* abertura */
+.abre{background:var(--rosa);color:#fff;overflow:hidden}
+.abre>.wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:48px;padding-bottom:56px}
+.abre .quem{font-size:13px;letter-spacing:1.4px;text-transform:uppercase;font-weight:700;margin-bottom:18px}
+.abre h1{font-size:clamp(44px,5.8vw,78px);line-height:1.14;margin-bottom:20px}
+.abre .lead{font-size:19px;font-weight:500;margin-bottom:14px}
+.abre .sub{font-size:16px;margin-bottom:26px;opacity:.95}
+.botoes{display:flex;flex-wrap:wrap;gap:12px}
+.bt{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;font:800 15px/1.2 Montserrat,sans-serif;letter-spacing:.6px;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
+.bt.am{background:var(--amarelo);color:var(--tinta)}
+.bt.br{background:#fff;color:var(--tinta)}
+.bt.tn{background:var(--tinta);color:#fff}
+.bt small{font-weight:600;font-size:12px;opacity:.75;text-transform:none;letter-spacing:0}
+.foto-abre{position:relative}
+.foto-abre img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.selo-ia{position:absolute;left:10px;top:10px;background:rgba(29,29,29,.85);color:#fff;font:700 11px/1 Montserrat;letter-spacing:1px;text-transform:uppercase;padding:7px 9px}
+.roseta-disco{position:absolute;right:-14px;bottom:-14px;width:96px;height:96px;background:#fff;border-radius:50%;padding:6px}
+.roseta-disco img{border-radius:50%}
+.estrela{position:absolute;left:-26px;bottom:-26px;width:104px;height:104px;display:grid;place-items:center}
+.estrela svg{position:absolute;inset:0}
+.estrela span{position:relative;font:400 52px/1 Anton,Impact,sans-serif;color:var(--tinta);margin-top:14px}
+.indice{background:var(--tinta);color:#fff}
+.indice ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;padding:0}
+.indice li a{display:flex;gap:10px;align-items:baseline;color:#fff;text-decoration:none;padding:14px 12px 14px 0;min-height:var(--tap);font-size:14px;font-weight:600;border-top:1px solid #3a3a3a}
+.indice li a b{font:400 20px/1 Anton,Impact,sans-serif;color:var(--amarelo);min-width:28px}
+.indice li a:hover{color:var(--amarelo)}
+
+/* seções */
+section.s{padding:64px 0;border-top:1px solid var(--linha)}
+.cab{margin-bottom:28px}
+.cab .num{font:400 18px/1 Anton,Impact,sans-serif;color:var(--rosa);letter-spacing:1px}
+.cab h2{font-size:clamp(32px,4.6vw,56px);line-height:1.14;margin:8px 0 14px}
+.cab p{font-size:18px}
+h3{font-weight:800;text-transform:uppercase;letter-spacing:.8px;font-size:15px;margin:36px 0 12px}
+.grid{display:grid;gap:18px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+figure figcaption{font-size:14px;color:var(--cinza);margin-top:8px;line-height:1.4}
+figure figcaption b{color:var(--tinta)}
+.amplia{display:block;position:relative;background:#fff}
+.amplia::after{content:"ampliar";position:absolute;right:8px;bottom:8px;background:var(--tinta);color:#fff;font:700 11px/1 Montserrat;letter-spacing:1px;text-transform:uppercase;padding:6px 8px;opacity:.85}
+.sombra{box-shadow:0 1px 0 rgba(0,0,0,.06),0 6px 18px rgba(0,0,0,.08)}
+
+/* ideia */
+.virada{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:stretch;margin:8px 0 8px}
+.virada div{padding:22px;background:#fff}
+.virada .de{border-left:8px solid var(--linha)}
+.virada .para{background:var(--rosa);color:#fff}
+.virada .seta{display:grid;place-items:center;font:400 44px/1 Anton,Impact,sans-serif;color:var(--rosa);background:none;padding:0}
+.virada .rot{display:block;margin-bottom:8px}
+.virada q{font-size:20px;font-weight:700;quotes:"\201C" "\201D"}
+.tres{counter-reset:t;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.tres li{background:#fff;padding:20px 20px 22px;counter-increment:t;position:relative}
+.tres li::before{content:counter(t);display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--amarelo);border:3px solid var(--tinta);font:400 22px/1 Anton,Impact,sans-serif;margin-bottom:12px}
+.tres li b{display:block;font-size:17px;margin-bottom:4px}
+.tres li span{font-size:15px}
+.forma{background:var(--tinta);color:#fff;padding:28px;margin-top:28px;display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:center}
+.forma .anton{font-size:clamp(28px,3.4vw,42px);line-height:1.15}
+.forma p{font-size:16px}
+
+/* estações */
+.estacoes{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.estacoes li{background:#fff;padding:20px;border-top:8px solid var(--rosa);display:flex;flex-direction:column;gap:6px}
+.estacoes li.troca{border-top-color:var(--amarelo);background:var(--rosa-claro)}
+.estacoes .n{font:400 30px/1 Anton,Impact,sans-serif;color:var(--rosa)}
+.estacoes b{font-size:17px}
+.estacoes span{font-size:15px}
+.estacoes .tipo{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;font-weight:700;color:var(--cinza)}
+.duracoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:18px;background:#fff}
+.duracoes div{padding:18px 20px;border-left:1px solid var(--linha)}
+.duracoes div:first-child{border-left:0}
+.duracoes .anton{font-size:34px;color:var(--rosa);display:block;line-height:1.1}
+.kit{background:#fff;padding:20px 24px;margin-top:18px;font-size:16px}
+
+/* cartas */
+.cartas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.carta{background:none;border:0;padding:0;cursor:pointer;perspective:1200px;width:100%;text-align:left;font:inherit;color:inherit}
+.carta .gira{position:relative;display:block;aspect-ratio:744/1042;transition:transform .5s;transform-style:preserve-3d}
+.carta img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.carta .v{transform:rotateY(180deg)}
+.carta[aria-pressed="true"] .gira{transform:rotateY(180deg)}
+.carta .leg{display:block;font-size:14px;color:var(--cinza);margin-top:8px}
+.carta .leg b{color:var(--tinta)}
+@media (prefers-reduced-motion:reduce){.carta .gira{transition:none}}
+.dica{display:inline-block;background:var(--amarelo);font-weight:700;font-size:14px;padding:6px 10px;margin-bottom:18px}
+
+/* carrossel (componente da biblioteca) */
+.car{max-width:var(--car-w,460px);margin:0;background:#fff;overflow:hidden}
+.car-stage{position:relative}
+.car-track{display:flex;aspect-ratio:var(--car-ar,4/5);overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;cursor:grab}
+.car-track::-webkit-scrollbar{display:none}
+.car-track.drag{cursor:grabbing;user-select:none}
+.car-slide{flex:0 0 100%;margin:0;scroll-snap-align:center;scroll-snap-stop:always}
+.car-slide img{display:block;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none}
+.car-count{position:absolute;top:12px;right:12px;background:rgba(0,0,0,.72);color:#fff;font:600 14px/1 Montserrat;padding:6px 11px;border-radius:999px;pointer-events:none}
+.car-btn{position:absolute;top:50%;transform:translateY(-50%);width:var(--tap);height:var(--tap);border-radius:50%;border:0;background:rgba(255,255,255,.94);color:var(--tinta);font:400 28px/1 Montserrat;cursor:pointer;box-shadow:0 1px 6px rgba(0,0,0,.35)}
+.car-btn.prev{left:8px}.car-btn.next{right:8px}.car-btn[disabled]{display:none}
+.car-dots{display:flex;justify-content:center;flex-wrap:wrap;padding:6px 12px 10px}
+.car-dots button{width:24px;height:var(--tap);border:0;background:none;padding:0;cursor:pointer;position:relative}
+.car-dots button::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;border-radius:50%;background:var(--tinta);opacity:.35}
+.car-dots button[aria-current="true"]::after{background:var(--rosa);opacity:1;transform:scale(1.35)}
+
+/* redes: antes, durante, depois */
+.fases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-bottom:28px}
+.fase{background:#fff;padding:20px 22px 22px;position:relative;border-left:1px solid var(--linha)}
+.fase:first-child{border-left:0}
+.fase .anton{font-size:34px;line-height:1}
+.fase .anton i{font-style:normal;background:var(--amarelo);padding:0 .15em}
+.fase p{font-size:15px;margin-top:10px}
+.fase ul{font-size:15px;margin:10px 0 0 18px}
+.camadas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.camadas div{background:var(--tinta);color:#fff;padding:18px 20px;font-size:15px}
+.camadas b{display:block;color:var(--amarelo);text-transform:uppercase;letter-spacing:1px;font-size:13px;margin-bottom:6px}
+.bloco-fase{margin-top:44px}
+.bloco-fase>.rot{display:inline-block;background:var(--rosa);color:#fff;padding:6px 10px;margin-bottom:16px}
+.lado{display:grid;grid-template-columns:460px 1fr;gap:32px;align-items:start}
+.legenda-pronta{background:#fff;padding:18px 20px;font-size:15px;white-space:pre-line}
+.roteiro{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.roteiro figure{flex:0 0 170px;scroll-snap-align:start}
+.roteiro img{border-radius:6px}
+.roteiro figcaption{font-size:13px}
+.stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:780px}
+.stories img{border-radius:10px}
+
+/* identidade */
+.cores{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:6px}
+.cor{background:#fff;font-size:14px}
+.cor i{display:block;height:72px}
+.cor div{padding:10px 12px}
+.tipos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.tipo{background:#fff;padding:20px}
+.tipo .ex1{font:400 40px/1.1 Anton,Impact,sans-serif;text-transform:uppercase}
+.tipo .ex2{font:500 18px/1.45 Montserrat}
+
+/* tabela do TDR */
+.tabela{overflow-x:auto;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:15px;min-width:560px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #e5e5e5;vertical-align:top}
+th{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;background:var(--tinta);color:#fff}
+td a{font-weight:700}
+
+/* André */
+.andre{background:var(--rosa);color:#fff;padding:64px 0}
+.andre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.andre h2{font-size:clamp(32px,4.6vw,56px);line-height:1.14;margin:8px 0 18px}
+.andre p{font-size:18px;margin-bottom:12px}
+.andre .mail{font-size:20px;font-weight:800;color:#fff}
+.andre .caixa{background:#fff;color:var(--tinta);padding:24px}
+.andre .caixa p{font-size:16px}
+.andre .caixa .botoes{flex-direction:column;align-items:stretch;margin-top:14px}
+
+/* rodapé de autoria e uso (componente da biblioteca) */
+.rod{background:var(--tinta);color:#ddd;padding:40px 0 48px;font-size:15px}
+.rod p{margin:0 0 12px;max-width:90ch}
+.rod strong{color:#fff}
+.rod a{color:var(--amarelo)}
+.rod .assina{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.rod .assina img{width:56px;height:56px;border-radius:50%;background:#fff;padding:3px}
+.rod .assina span{font:400 22px/1.1 Anton,Impact,sans-serif;text-transform:uppercase;color:#fff}
+.rod ul{margin:0 0 12px 18px}
+.rod-links{display:flex;flex-wrap:wrap;gap:0 22px;list-style:none;margin:8px 0 0!important}
+.rod-links a{display:inline-flex;align-items:center;min-height:var(--tap);font-weight:700;text-decoration:none}
+
+/* responsivo */
+@media (max-width:980px){
+  .indice ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cartas{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .lado{grid-template-columns:1fr}
+}
+@media (max-width:820px){
+  .abre>.wrap{grid-template-columns:1fr;gap:34px;padding-top:32px}
+  .foto-abre{margin:0 14px 18px 18px}
+  .g3,.g4,.estacoes,.tres,.camadas{grid-template-columns:1fr}
+  .g2{grid-template-columns:1fr}
+  .virada{grid-template-columns:1fr}
+  .virada .seta{transform:rotate(90deg);height:40px}
+  .forma{grid-template-columns:1fr}
+  .duracoes,.fases{grid-template-columns:1fr}
+  .duracoes div,.fase{border-left:0;border-top:1px solid var(--linha)}
+  .duracoes div:first-child,.fase:first-child{border-top:0}
+  .cores{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tipos{grid-template-columns:1fr}
+  .andre .wrap{grid-template-columns:1fr}
+  section.s{padding:48px 0}
+}
+@media (max-width:560px){
+  body{font-size:16px}
+  .cartas{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .stories{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .barra .aviso{font-size:11px}
+  .abre .lead{font-size:18px}
+  .bt{width:100%;justify-content:center}
+  .indice ol{grid-template-columns:1fr}
+  .cab p{font-size:17px}
+  table{min-width:0}thead{display:none}tr{display:block;padding:12px 0;border-bottom:1px solid #e5e5e5}td{display:block;border:0;padding:3px 16px}td:first-child{font-weight:800}td:nth-child(2)::before{content:"Nesta página: ";font-weight:600}td:nth-child(3)::before{content:"Na proposta: ";font-weight:600}
+}
+</style>
+</head>
+<body>
+
+<div class="barra" role="banner">
+  <div class="wrap">
+    <p class="aviso"><b>Estudo para candidatura</b> · não é material oficial da Aliança</p>
+    <nav aria-label="Seções">
+      <a href="#ideia">Ideia</a><a href="#montagem">Montagem</a><a href="#pecas">Peças</a><a href="#redes">Redes</a><a href="#identidade">Identidade</a><a href="#andre">Quem fez</a>
+    </nav>
+  </div>
+</div>
+
+<main id="topo">
+
+<header class="abre">
+  <div class="wrap">
+    <div>
+      <p class="quem">Estudo de André Dib de Seixas para a candidatura à consultoria da Tenda</p>
+      <h1 class="anton"><span class="tj am">Quem decide</span><br><span class="tj br">o que você come?</span></h1>
+      <p class="lead">Este é o estudo de uma Tenda da Publicidade de Alimentos, a sexta da família das tendas da Aliança, feito para esta candidatura.</p>
+      <p class="sub">Abaixo estão a ideia, como a Tenda se monta, as peças desenhadas (painéis, cartas, guia, carrossel, vídeo, stories), a Tenda nas redes antes, durante e depois, e a identidade. A proposta de trabalho e o currículo estão para baixar.</p>
+      <div class="botoes">
+        <a class="bt am" href="pdf/proposta-tenda-publicidade.pdf" download>Baixar a proposta <small>PDF</small></a>
+        <a class="bt br" href="pdf/cv-andre-dib-de-seixas.pdf" download>Baixar o currículo <small>PDF</small></a>
+      </div>
+    </div>
+    <div class="foto-abre">
+      <img src="img/id/tenda-praca-IA.jpg" width="1440" height="1072" alt="Adultos diante de uma tenda rosa numa praça, olhando cartazes; uma pessoa fotografa com o celular. Imagem gerada por IA.">
+      <span class="selo-ia">Imagem gerada por IA</span>
+      <span class="estrela" aria-hidden="true"><svg viewBox="0 0 100 100"><polygon fill="#FADC26" points="50,2 58,30 86,14 70,42 98,50 70,58 86,86 58,70 50,98 42,70 14,86 30,58 2,50 30,42 14,14 42,30"/></svg><span>*</span></span>
+      <span class="roseta-disco"><img src="img/id/roseta.jpg" alt="Roseta da Aliança, como endosso" width="800" height="800"></span>
+    </div>
+  </div>
+  <nav class="indice" aria-label="O que tem nesta página">
+    <div class="wrap">
+      <ol>
+        <li><a href="#ideia"><b>01</b>A ideia</a></li>
+        <li><a href="#montagem"><b>02</b>Como a Tenda se monta</a></li>
+        <li><a href="#pecas"><b>03</b>Painéis, cartas e guia</a></li>
+        <li><a href="#redes"><b>04</b>A Tenda nas redes</a></li>
+        <li><a href="#identidade"><b>05</b>Identidade</a></li>
+        <li><a href="#arquivos"><b>06</b>Arquivos para replicar</a></li>
+        <li><a href="#tdr"><b>07</b>O que o TDR pede e onde está</a></li>
+        <li><a href="#andre"><b>08</b>Quem fez e contato</a></li>
+      </ol>
+    </div>
+  </nav>
+</header>
+
+<!-- 01 IDEIA -->
+<section class="s" id="ideia">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">01 · A ideia</span>
+      <h2 class="anton"><span class="tj rs">A propaganda decide</span> antes de mim</h2>
+      <p>A pergunta da faixa vem de casa: em 2019, a Aliança e parceiros fizeram no Rio e em São Paulo os encontros "Quem decide o que seu filho come?". Aqui ela se abre a todo mundo e nomeia o problema sem culpar ninguém.</p>
+    </div>
+    <div class="virada">
+      <div class="de"><span class="rot">Quem chega pensa</span><q>Eu escolho mal, é só dizer não.</q></div>
+      <div class="seta" aria-hidden="true">→</div>
+      <div class="para"><span class="rot">Quem sai pensa</span><q>A propaganda decide antes de mim, isso tem regra, e eu posso agir.</q></div>
+    </div>
+    <h3>Para isso, a Tenda resolve três coisas, nesta ordem</h3>
+    <ol class="tres">
+      <li><b>A pessoa não reconhece a publicidade</b><span>quando ela vem na embalagem, na escola, no esporte, no influenciador ou no feed.</span></li>
+      <li><b>Quando reconhece, acha que o problema é dela.</b><span>A Tenda tira a culpa de pai, mãe e criança.</span></li>
+      <li><b>Quando entende, não sabe o que fazer.</b><span>Cada estação fecha num gesto concreto: denunciar, assinar, registrar, perguntar a quem decide.</span></li>
+    </ol>
+    <div class="forma">
+      <p class="anton"><span class="tj am">A Tenda se veste de anúncio</span><br>para desmontá-lo.</p>
+      <div>
+        <p>Ela usa a linguagem da publicidade de alimentos (o cartaz de oferta, a estrela de "NOVO!", o mascote, o selo de "com vitaminas", o selo verde) e abre cada truque na frente do público. É o gesto da Tenda da Rotulagem, levado da embalagem para o anúncio.</p>
+        <p style="margin-top:10px">Sempre com produto e mascote inventados: o cereal Crocolá e o jacaré Crocolino não existem. Nenhuma marca real.</p>
+      </div>
+    </div>
+    <h3>O que ela acrescenta à família</h3>
+    <ol class="tres">
+      <li><b>A publicidade de hoje</b><span>digital e pessoal. O ECA Digital (Lei 15.211/2025), em vigor desde 17/03/2026, proíbe perfilar crianças e adolescentes para publicidade comercial.</span></li>
+      <li><b>O clima</b><span>pelo caminho mais curto: o "selo verde" do anúncio de ultraprocessado.</span></li>
+      <li><b>Educação que termina em ação</b><span>e não em "escolha melhor no mercado".</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 02 MONTAGEM -->
+<section class="s" id="montagem">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">02 · Como a Tenda se monta</span>
+      <h2 class="anton">Núcleo fixo, <span class="tj am">módulo que troca</span></h2>
+      <p>O que é permanente (ler o anúncio, conhecer o direito, denunciar) não muda. A "ação do momento" troca quando a pauta muda, por exemplo com a decisão da ADI 7788 no STF.</p>
+    </div>
+    <ol class="estacoes">
+      <li><span class="n">1</span><span class="tipo">Faixa</span><b>"Quem decide o que você come?"</b><span>O chamariz, de longe.</span></li>
+      <li><span class="n">2</span><span class="tipo">Painel</span><b>O anúncio desmontado</b><span>Um anúncio inventado, em tamanho grande, com os 5 truques marcados e numerados.</span></li>
+      <li><span class="n">3</span><span class="tipo">Painel</span><b>Onde a publicidade te encontra, e o que diz a regra</b><span>O dia de uma pessoa ligado aos direitos e ao OPA, o canal de denúncia do Idec.</span></li>
+      <li><span class="n">4</span><span class="tipo">Mesa</span><b>Jogo "Promessa × Fato"</b><span>A promessa na frente da carta, o fato no verso. Uma delas é a do selo verde.</span></li>
+      <li><span class="n">5</span><span class="tipo">Celular</span><b>"O que o seu feed te mostra?"</b><span>A pessoa acha um anúncio de comida no próprio celular e marca os truques. Na escola, com o adulto.</span></li>
+      <li class="troca"><span class="n">6</span><span class="tipo">Módulo trocável</span><b>Cartão "ação do momento", com QR</b><span>Entregue depois do gesto: denunciar no OPA, assinar a mobilização vigente, gravar um compromisso.</span></li>
+    </ol>
+    <h3>Uma espinha, três durações</h3>
+    <div class="duracoes">
+      <div><span class="anton">5 min</span><b>Praça</b><br><span>uma carta, uma pergunta, um +1 no contador.</span></div>
+      <div><span class="anton">30 min</span><b>Roda</b><br><span>as seis cartas, as embalagens, uma ação do grupo.</span></div>
+      <div><span class="anton">90 min</span><b>Oficina na escola</b><br><span>a turma fotografa a publicidade em volta da escola, sem rosto, e decide a quem mostrar.</span></div>
+    </div>
+    <p class="kit"><b>Para replicar:</b> um kit em caixa, montado por 2 pessoas, com impressão simples, arquivos editáveis, guia de facilitação, ficha de medição e kit de comunicação para cada Núcleo. O piloto é que vai dizer se 2 pessoas bastam.</p>
+  </div>
+</section>
+
+<!-- 03 PEÇAS -->
+<section class="s" id="pecas">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">03 · Painéis, cartas e guia</span>
+      <h2 class="anton">A amostra, <span class="tj am">pronta para imprimir</span></h2>
+      <p>Uma parte da Tenda já desenhada, com os textos conferidos nas fontes. Toque numa peça para ampliar.</p>
+    </div>
+
+    <div class="grid g2">
+      <figure>
+        <a class="amplia sombra" href="img/pecas/painel-1.png" target="_blank" rel="noopener"><img src="img/pecas/painel-1.jpg" width="1400" height="1867" loading="lazy" alt="Painel 1, O anúncio desmontado: a caixa do cereal fictício Crocolá e o mascote Crocolino, com cinco truques numerados: mascote, brinde, promessa de saúde, imagem que não está dentro e selo verde."></a>
+        <figcaption><b>Painel 1 · O anúncio desmontado.</b> 90 × 120 cm, legível a 2 m. Cada número no anúncio abre o seu truque e termina numa pergunta.</figcaption>
+      </figure>
+      <figure>
+        <a class="amplia sombra" href="img/pecas/painel-2.png" target="_blank" rel="noopener"><img src="img/pecas/painel-2.jpg" width="1400" height="1867" loading="lazy" alt="Painel 2, Onde a publicidade te encontra e o que diz a regra: um dia em cinco paradas, da mesa do café ao influenciador, cada uma com a regra em tarja amarela."></a>
+        <figcaption><b>Painel 2 · Onde a publicidade te encontra, e o que diz a regra.</b> Cinco paradas do dia, cada uma com a regra (CDC, Conanda, ECA Digital) e o caminho da denúncia.</figcaption>
+      </figure>
+    </div>
+
+    <h3>Jogo "Promessa × Fato" · 6 cartas, 63 × 88 mm</h3>
+    <p class="dica">Toque na carta para virar: na frente, a promessa; no verso, o fato.</p>
+    <div class="cartas" id="cartas">
+      <button type="button" class="carta" aria-pressed="false" aria-label="Carta 1, Com vitaminas e minerais. Toque para virar."><span class="gira"><img class="f" src="img/pecas/carta-1-frente.jpg" alt="" loading="lazy" width="744" height="1042"><img class="v" src="img/pecas/carta-1-verso.jpg" alt="" loading="lazy" width="744" height="1042"></span><span class="leg"><b>1</b> · "Com vitaminas e minerais!"</span></button>
+      <button type="button" class="carta" aria-pressed="false" aria-label="Carta 2, Sabor de fruta de verdade. Toque para virar."><span class="gira"><img class="f" src="img/pecas/carta-2-frente.jpg" alt="" loading="lazy" width="744" height="1042"><img class="v" src="img/pecas/carta-2-verso.jpg" alt="" loading="lazy" width="744" height="1042"></span><span class="leg"><b>2</b> · "Sabor de fruta de verdade!"</span></button>
+      <button type="button" class="carta" aria-pressed="false" aria-label="Carta 3, Ganhe um brinquedo. Toque para virar."><span class="gira"><img class="f" src="img/pecas/carta-3-frente.jpg" alt="" loading="lazy" width="744" height="1042"><img class="v" src="img/pecas/carta-3-verso.jpg" alt="" loading="lazy" width="744" height="1042"></span><span class="leg"><b>3</b> · "Ganhe um brinquedo!"</span></button>
+      <button type="button" class="carta" aria-pressed="false" aria-label="Carta 4, O favorito da criançada. Toque para virar."><span class="gira"><img class="f" src="img/pecas/carta-4-frente.jpg" alt="" loading="lazy" width="744" height="1042"><img class="v" src="img/pecas/carta-4-verso.jpg" alt="" loading="lazy" width="744" height="1042"></span><span class="leg"><b>4</b> · "O favorito da criançada!"</span></button>
+      <button type="button" class="carta" aria-pressed="false" aria-label="Carta 5, Todo mundo está comendo. Toque para virar."><span class="gira"><img class="f" src="img/pecas/carta-5-frente.jpg" alt="" loading="lazy" width="744" height="1042"><img class="v" src="img/pecas/carta-5-verso.jpg" alt="" loading="lazy" width="744" height="1042"></span><span class="leg"><b>5</b> · "Todo mundo está comendo."</span></button>
+      <button type="button" class="carta" aria-pressed="false" aria-label="Carta 6, Embalagem amiga do planeta, a carta do clima. Toque para virar."><span class="gira"><img class="f" src="img/pecas/carta-6-frente.jpg" alt="" loading="lazy" width="744" height="1042"><img class="v" src="img/pecas/carta-6-verso.jpg" alt="" loading="lazy" width="744" height="1042"></span><span class="leg"><b>6</b> · "Embalagem amiga do planeta", a carta do clima</span></button>
+      <figure><img class="sombra" style="border-radius:10px" src="img/pecas/carta-guia.jpg" alt="Carta de instruções do jogo Promessa × Fato." loading="lazy" width="744" height="1042"><figcaption>Carta de regras</figcaption></figure>
+      <figure><img class="sombra" style="border-radius:10px" src="img/pecas/carta-final.jpg" alt="Carta final: você desmontou 6 promessas, agora leva uma com você, com QR da ação do momento." loading="lazy" width="744" height="1042"><figcaption>Carta final, com o QR da ação</figcaption></figure>
+    </div>
+
+    <h3>Guia de facilitação · estação Promessa × Fato</h3>
+    <div class="grid g2">
+      <figure><a class="amplia sombra" href="img/pecas/guia-esq.png" target="_blank" rel="noopener"><img src="img/pecas/guia-esq.jpg" loading="lazy" width="1240" height="1754" alt="Guia, página esquerda: para que serve, o que levar, montagem em 10 minutos e roteiro de perguntas."></a><figcaption><b>Página esquerda.</b> Para que serve, montagem com 2 pessoas em 10 minutos e o roteiro de perguntas: o monitor pergunta, não dá aula.</figcaption></figure>
+      <figure><a class="amplia sombra" href="img/pecas/guia-dir.png" target="_blank" rel="noopener"><img src="img/pecas/guia-dir.jpg" loading="lazy" width="1240" height="1754" alt="Guia, página direita: três durações, variações por idade, quando eu não sei e registro."></a><figcaption><b>Página direita.</b> As três durações, as variações por idade e o "quando eu não sei".</figcaption></figure>
+    </div>
+    <div class="grid g2" style="margin-top:18px">
+      <figure><a class="amplia sombra" href="img/pecas/ficha-medicao.png" target="_blank" rel="noopener"><img src="img/pecas/ficha-medicao.jpg" loading="lazy" width="1240" height="1760" alt="Ficha de medição: termômetro com três perguntas na chegada e na saída, alcance e ações geradas."></a><figcaption><b>Ficha de medição.</b> Termômetro de três perguntas, alcance e ações geradas. Sem nome nem foto de criança.</figcaption></figure>
+      <figure><img class="sombra" src="img/pecas/contador.jpg" loading="lazy" width="1240" height="1754" alt="Contador físico: hoje, aqui, já desmontamos tantos anúncios de comida."><figcaption><b>Contador físico (A3).</b> "Hoje, aqui, já desmontamos ___ anúncios de comida." Vira foto e vira post.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 04 REDES -->
+<section class="s" id="redes">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">04 · A Tenda nas redes</span>
+      <h2 class="anton">Feita para gerar conteúdo, <span class="tj am">não só para ser fotografada</span></h2>
+      <p>O que acontece na Tenda vira post, story e envio do público. Cada montagem tem link e QR próprios, para saber de onde veio quem veio. Não prometemos alcance: propomos medir.</p>
+    </div>
+    <div class="fases">
+      <div class="fase"><span class="anton"><i>Antes</i></span><p>O Núcleo publica a convocação em colaboração com a Aliança e organizações locais, com um único pedido: "traga um anúncio de comida do seu celular".</p></div>
+      <div class="fase"><span class="anton"><i>Durante</i></span><p>A estação do celular vira fonte de conteúdo: mural e contador à vista, o jogo em 30 segundos, modelo de story e carta-desafio com legenda pronta.</p></div>
+      <div class="fase"><span class="anton"><i>Depois</i></span><p>Em até 48 horas, a devolutiva ("hoje o bairro desmontou ___ anúncios"). Os envios do público alimentam a série semanal "Anúncio desmontado".</p></div>
+    </div>
+    <div class="camadas">
+      <div><b>Alcance</b>posts de cada montagem, comparados com o que os perfis já registram hoje.</div>
+      <div><b>Ação</b>envios ao mural, leituras do QR, denúncias ao OPA, assinaturas.</div>
+      <div><b>Replicação</b>pedidos do kit e montagens feitas por outros Núcleos.</div>
+    </div>
+
+    <div class="bloco-fase">
+      <span class="rot">Antes · convocação e carrossel</span>
+      <div class="lado">
+        <div class="car sombra" data-carousel role="group" aria-roledescription="carrossel" aria-label="Carrossel de mobilização, 7 telas">
+          <div class="car-stage">
+            <div class="car-track" tabindex="0" aria-label="Carrossel de mobilização, deslize ou use as setas do teclado">
+              <figure class="car-slide"><img src="img/pecas/car-1.jpg" width="1080" height="1350" alt="Tela 1 de 7: Quem decide o que você come? A Tenda da Publicidade de Alimentos quer ir até o seu bairro. Imagem gerada por IA."></figure>
+              <figure class="car-slide"><img src="img/pecas/car-2.jpg" width="1080" height="1350" loading="lazy" alt="Tela 2 de 7: A propaganda decide antes de você."></figure>
+              <figure class="car-slide"><img src="img/pecas/car-3.jpg" width="1080" height="1350" loading="lazy" alt="Tela 3 de 7: Na Tenda, a gente desmonta o anúncio na frente de todo mundo."></figure>
+              <figure class="car-slide"><img src="img/pecas/car-4.jpg" width="1080" height="1350" loading="lazy" alt="Tela 4 de 7: E depois de desmontar, a gente age."></figure>
+              <figure class="car-slide"><img src="img/pecas/car-5.jpg" width="1080" height="1350" loading="lazy" alt="Tela 5 de 7: Você não precisa ser especialista. O kit vem pronto."></figure>
+              <figure class="car-slide"><img src="img/pecas/car-6.jpg" width="1080" height="1350" loading="lazy" alt="Tela 6 de 7: Serve para praça, feira, escola, posto de saúde, universidade, evento do seu Núcleo."></figure>
+              <figure class="car-slide"><img src="img/pecas/car-7.jpg" width="1080" height="1350" loading="lazy" alt="Tela 7 de 7: Leve a Tenda para o seu território! Apoie, participe, divulgue!"></figure>
+            </div>
+            <span class="car-count" aria-hidden="true"></span>
+            <button class="car-btn prev" type="button" aria-label="Tela anterior">&lsaquo;</button>
+            <button class="car-btn next" type="button" aria-label="Próxima tela">&rsaquo;</button>
+          </div>
+          <div class="car-dots"></div>
+        </div>
+        <div>
+          <p style="margin-bottom:14px"><b>Carrossel "Monte a Tenda no seu território".</b> Sete telas em 4:5, alternando campo rosa e foto com tarja, como as séries da Aliança. Deslize no celular.</p>
+          <figure style="max-width:340px"><img class="sombra" src="img/pecas/convocacao.jpg" width="1080" height="1350" loading="lazy" alt="Post de convocação: sábado tem Tenda no bairro. Traga um anúncio de comida do seu celular. Imagem gerada por IA."><figcaption><b>Convocação em colaboração</b> (Núcleo, Aliança e organização local), com um único pedido.</figcaption></figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="bloco-fase">
+      <span class="rot">Durante · vídeo de 30 s em 8 quadros</span>
+      <p style="margin-bottom:14px">Formato demonstração, 9:16. Só mãos, mesa e cartas, nenhum rosto. Deslize para o lado.</p>
+      <div class="roteiro" tabindex="0" aria-label="Roteiro do vídeo em 8 quadros">
+        <figure><img src="img/pecas/quadro-1.jpg" width="540" height="960" loading="lazy" alt="Quadro 1"><figcaption><b>0–3 s</b> · "Esse anúncio tem 5 truques."</figcaption></figure>
+        <figure><img src="img/pecas/quadro-2.jpg" width="540" height="960" loading="lazy" alt="Quadro 2"><figcaption><b>3–7 s</b> · "Primeiro: um amigo pra criança."</figcaption></figure>
+        <figure><img src="img/pecas/quadro-3.jpg" width="540" height="960" loading="lazy" alt="Quadro 3"><figcaption><b>7–11 s</b> · "Segundo: você compra a figurinha. O cereal vem junto."</figcaption></figure>
+        <figure><img src="img/pecas/quadro-4.jpg" width="540" height="960" loading="lazy" alt="Quadro 4"><figcaption><b>11–16 s</b> · "Terceiro: vitamina na estrela. E o açúcar?"</figcaption></figure>
+        <figure><img src="img/pecas/quadro-5.jpg" width="540" height="960" loading="lazy" alt="Quadro 5"><figcaption><b>16–20 s</b> · "Quarto: cadê o trigo e o leite da foto?"</figcaption></figure>
+        <figure><img src="img/pecas/quadro-6.jpg" width="540" height="960" loading="lazy" alt="Quadro 6"><figcaption><b>20–24 s</b> · "Quinto: selo verde. Quem deu?"</figcaption></figure>
+        <figure><img src="img/pecas/quadro-7.jpg" width="540" height="960" loading="lazy" alt="Quadro 7"><figcaption><b>24–27 s</b> · "Achou os cinco?"</figcaption></figure>
+        <figure><img src="img/pecas/quadro-8.jpg" width="540" height="960" loading="lazy" alt="Quadro 8"><figcaption><b>27–30 s</b> · "Então leva a Tenda pro seu bairro."</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="bloco-fase">
+      <span class="rot">Durante · story, carta-desafio e post</span>
+      <div class="grid g2" style="align-items:start">
+        <div>
+          <div class="stories">
+            <img src="img/pecas/story-1.jpg" width="1080" height="1920" loading="lazy" alt="Story 1: Anúncio desmontado. Quantos truques você acha aqui? Enquete.">
+            <img src="img/pecas/story-2.jpg" width="1080" height="1920" loading="lazy" alt="Story 2: os cinco truques numerados.">
+            <img src="img/pecas/story-3.jpg" width="1080" height="1920" loading="lazy" alt="Story 3: Viu um assim por aí? Denuncie no OPA, do Idec.">
+          </div>
+          <p style="margin-top:10px;font-size:15px"><b>Modelo de story "Anúncio desmontado"</b>, em 3 telas, editável pelo Núcleo.</p>
+        </div>
+        <div class="grid g2">
+          <figure><img class="sombra" src="img/pecas/desafio-frente.jpg" width="1200" height="1800" loading="lazy" alt="Carta-desafio, frente: ache 1 anúncio de comida no seu celular hoje, marque os truques, poste."><figcaption><b>Carta-desafio</b>, frente</figcaption></figure>
+          <figure><img class="sombra" src="img/pecas/desafio-verso.jpg" width="1200" height="1800" loading="lazy" alt="Carta-desafio, verso: como fazer e legenda pronta."><figcaption>Verso, com a legenda pronta</figcaption></figure>
+        </div>
+      </div>
+      <figure style="max-width:340px;margin-top:22px"><img class="sombra" src="img/pecas/post-truques.jpg" width="1080" height="1350" loading="lazy" alt="Post: esse anúncio tem 5 truques. Ache todos."><figcaption><b>Post "5 truques".</b> O painel 1 em formato de feed.</figcaption></figure>
+    </div>
+
+    <div class="bloco-fase">
+      <span class="rot">Depois · devolutiva em até 48 h</span>
+      <div class="grid g3">
+        <img class="sombra" src="img/pecas/devolutiva-1.jpg" width="1080" height="1350" loading="lazy" alt="Devolutiva, tela 1: hoje o bairro desmontou tantos anúncios.">
+        <img class="sombra" src="img/pecas/devolutiva-2.jpg" width="1080" height="1350" loading="lazy" alt="Devolutiva, tela 2.">
+        <img class="sombra" src="img/pecas/devolutiva-3.jpg" width="1080" height="1350" loading="lazy" alt="Devolutiva, tela 3.">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 IDENTIDADE -->
+<section class="s" id="identidade">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">05 · Identidade</span>
+      <h2 class="anton">A sexta tenda, <span class="tj am">com cara de oferta</span></h2>
+      <p>Cada tenda da Aliança tem nome, cor e letreiro próprios, com a roseta como endosso. A da Publicidade toma o rosa do cartaz de oferta, uma cor que nenhuma tenda anterior usou, e troca o preço da estrela por um asterisco: o sinal da letra miúda.</p>
+    </div>
+    <div class="grid g2">
+      <figure><img class="sombra" src="img/id/letreiro.jpg" loading="lazy" alt="Letreiro: Tenda da Publicidade de Alimentos, em letra de encarte sobre campo rosa, com estrela amarela e asterisco."><figcaption><b>Letreiro.</b> Três linhas, como placa de encarte.</figcaption></figure>
+      <figure><img class="sombra" src="img/id/faixa.jpg" loading="lazy" alt="Faixa da Tenda: Quem decide o que você come?, em tarjas, com a estrela e a assinatura com a roseta."><figcaption><b>Faixa (5:1).</b> A pergunta em tarja e a assinatura "uma tenda da Aliança".</figcaption></figure>
+    </div>
+    <h3>Cor e tipo</h3>
+    <div class="cores">
+      <div class="cor"><i style="background:#B5115F"></i><div><b>Rosa-oferta</b><br>#B5115F · campo dominante</div></div>
+      <div class="cor"><i style="background:#FADC26"></i><div><b>Amarelo-preço</b><br>#FADC26 · tarja e estrela</div></div>
+      <div class="cor"><i style="background:#1D1D1D"></i><div><b>Tinta</b><br>#1D1D1D · texto e fundo</div></div>
+      <div class="cor"><i style="background:#fff;border-bottom:1px solid #e5e5e5"></i><div><b>Branco</b><br>texto sobre rosa</div></div>
+    </div>
+    <div class="tipos">
+      <div class="tipo"><p class="rot" style="margin-bottom:8px">Títulos · Anton</p><p class="ex1">Quem decide o que você come?</p></div>
+      <div class="tipo"><p class="rot" style="margin-bottom:8px">Apoio · Montserrat, a fonte do site da Aliança</p><p class="ex2">Texto corrido, legendas e rótulos em caixa alta espaçada. Fontes gratuitas, para qualquer Núcleo editar.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 ARQUIVOS -->
+<section class="s" id="arquivos">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">06 · Arquivos para replicar</span>
+      <h2 class="anton">Qualquer Núcleo monta <span class="tj am">sem depender de mim</span></h2>
+      <p>Tudo sai em PDF pronto para gráfica e em formato editável, numa ferramenta que a equipe consiga usar, com fontes gratuitas. A licença é decisão da Aliança.</p>
+    </div>
+    <figure><a class="amplia sombra" href="img/pecas/ficha-arquivos.png" target="_blank" rel="noopener"><img src="img/pecas/ficha-arquivos.jpg" loading="lazy" width="1400" height="995" alt="Ficha: como entregamos os arquivos, com formatos, editáveis, licença a decidir e caixa do kit."></a><figcaption><b>Ficha "como entregamos os arquivos".</b></figcaption></figure>
+  </div>
+</section>
+
+<!-- 07 TDR -->
+<section class="s" id="tdr">
+  <div class="wrap">
+    <div class="cab">
+      <span class="num">07 · O que o termo de referência pede e onde está</span>
+      <h2 class="anton">Os 7 produtos do TDR</h2>
+      <p>O estudo mostra um pedaço dos produtos 1 a 6. A proposta descreve o caminho de cada um, de janeiro a junho de 2027, com validação do GT e do Núcleo SP no fim de cada etapa.</p>
+    </div>
+    <div class="tabela">
+      <table>
+        <thead><tr><th>Produto (TDR, item 4)</th><th>Nesta página</th><th>Na proposta</th></tr></thead>
+        <tbody>
+          <tr><td>1. Proposta metodológica</td><td><a href="#ideia">A ideia</a> e <a href="#montagem">a montagem</a></td><td>Método, princípios e limites; etapas 1 e 2</td></tr>
+          <tr><td>2. Identidade visual e materiais gráficos</td><td><a href="#identidade">Identidade</a></td><td>Etapa 2, com dois caminhos para validar</td></tr>
+          <tr><td>3. Painéis expositivos e recursos educativos</td><td><a href="#pecas">Painéis, cartas, contador</a></td><td>Etapas 3 e 5</td></tr>
+          <tr><td>4. Guia metodológico e facilitação</td><td><a href="#pecas">Página dupla do guia e ficha de medição</a></td><td>Etapas 3 e 5</td></tr>
+          <tr><td>5. Materiais digitais de comunicação</td><td><a href="#redes">Carrossel, vídeo, stories, convocação, devolutiva</a></td><td>Etapas 3, 4 e 5</td></tr>
+          <tr><td>6. Arquivos editáveis para reprodução</td><td><a href="#arquivos">Ficha dos arquivos</a></td><td>Etapa 6</td></tr>
+          <tr><td>7. Outros produtos pactuados</td><td>não tem seção</td><td>Aberto ao que a escuta de janeiro e o piloto mostrarem</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="botoes" style="margin-top:22px">
+      <a class="bt tn" href="pdf/proposta-tenda-publicidade.pdf" download>Baixar a proposta <small>PDF</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- 08 ANDRÉ -->
+<section class="andre" id="andre">
+  <div class="wrap">
+    <div>
+      <span class="rot">08 · Quem fez</span>
+      <h2 class="anton"><span class="tj am">André Dib de Seixas</span></h2>
+      <p>Sou publicitário formado pela ESPM e trabalho com comunicação, design e materiais educativos a serviço de educação e projetos sociais.</p>
+      <p>No Piauí, fiz mediação, escuta ativa e pesquisa em escolas públicas, com jovens, pais e professores. Criei materiais educativos no Instituto TIM, no programa Potenciar e nas orientações de TCC da ESPM.</p>
+      <p>Já atendi restaurantes em consultoria de marketing, e hoje planto e cultivo parte do que como.</p>
+      <p style="margin-top:18px"><a class="mail" href="mailto:atelie@gepeto.life">atelie@gepeto.life</a></p>
+    </div>
+    <div class="caixa">
+      <p class="rot" style="margin-bottom:8px">Para a comissão</p>
+      <p>A proposta descreve as seis etapas de janeiro a junho de 2027, o que cabe nos R$ 12.000 e como medir. O currículo traz a trajetória ligada ao termo de referência.</p>
+      <div class="botoes">
+        <a class="bt am" href="pdf/proposta-tenda-publicidade.pdf" download>Baixar a proposta <small>PDF</small></a>
+        <a class="bt tn" href="pdf/cv-andre-dib-de-seixas.pdf" download>Baixar o currículo <small>PDF</small></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rod">
+  <div class="wrap">
+    <div class="assina"><img src="img/id/roseta.jpg" alt="" width="56" height="56"><span>Tenda da Publicidade de Alimentos<br>Estudo para candidatura · não oficial</span></div>
+    <p><strong>Autoria:</strong> André Dib de Seixas, Ateliê Gepeto. <a href="mailto:atelie@gepeto.life">atelie@gepeto.life</a>.</p>
+    <p><strong>Uso:</strong> estudo feito só para a candidatura à consultoria da Tenda da Publicidade de Alimentos. Não é material oficial da Aliança pela Alimentação Adequada e Saudável, que não revisou nem aprovou este conteúdo. A roseta aparece só como endosso, como nas tendas da Aliança. Página compartilhada por link, sem indexação em buscadores.</p>
+    <p><strong>Produto e mascote:</strong> o cereal Crocolá e o mascote Crocolino são fictícios. Nenhuma marca real aparece nas peças.</p>
+    <p><strong>Imagens:</strong> as marcadas com o selo "Imagem gerada por IA" foram geradas com FLUX.2 Pro (fal.ai), só com adultos. As fotos são da Unsplash, de uso livre: Joshua Rawson-Harris, Good Faces, Darwin Boaventura e Jose Manuel Esp. Nenhuma criança identificável.</p>
+    <ul class="rod-links" aria-label="Ir para"><li><a href="#topo">Início</a></li><li><a href="#pecas">Peças</a></li><li><a href="#redes">Redes</a></li><li><a href="pdf/proposta-tenda-publicidade.pdf" download>Proposta (PDF)</a></li><li><a href="pdf/cv-andre-dib-de-seixas.pdf" download>Currículo (PDF)</a></li></ul>
+  </div>
+</footer>
+
+<script>
+/* cartas que viram */
+document.querySelectorAll('.carta').forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true')})});
+/* carrossel: componente da biblioteca (biblioteca/criacao/componentes/carrossel) */
+document.querySelectorAll('[data-carousel]').forEach(function(root){
+  var reduce=false;try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){}
+  var tr=root.querySelector('.car-track'),n=tr.children.length,cur=0;
+  var prev=root.querySelector('.prev'),next=root.querySelector('.next'),cnt=root.querySelector('.car-count'),dw=root.querySelector('.car-dots');
+  var dots=[];for(var k=0;k<n;k++){(function(k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ir para a tela '+(k+1));b.onclick=function(){go(k)};dw.appendChild(b);dots.push(b)})(k)}
+  function paint(i){cur=i;cnt.textContent=(i+1)+' / '+n;prev.disabled=i===0;next.disabled=i===n-1;dots.forEach(function(d,k){d.setAttribute('aria-current',k===i?'true':'false')})}
+  function go(i){i=Math.max(0,Math.min(n-1,i));tr.scrollTo({left:i*tr.clientWidth,behavior:reduce?'auto':'smooth'});paint(i)}
+  tr.addEventListener('scroll',function(){var i=Math.round(tr.scrollLeft/Math.max(1,tr.clientWidth));if(i!==cur&&i>=0&&i<n)paint(i)},{passive:true});
+  prev.onclick=function(){go(cur-1)};next.onclick=function(){go(cur+1)};
+  tr.addEventListener('keydown',function(e){var m={ArrowRight:cur+1,ArrowLeft:cur-1,Home:0,End:n-1}[e.key];if(m!==undefined){e.preventDefault();go(m)}});
+  var down=false,x0=0,s0=0;
+  tr.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button!==0)return;down=true;x0=e.clientX;s0=tr.scrollLeft;tr.style.scrollSnapType='none';tr.classList.add('drag')});
+  addEventListener('pointermove',function(e){if(down)tr.scrollLeft=s0-(e.clientX-x0)});
+  addEventListener('pointerup',function(e){if(!down)return;down=false;tr.classList.remove('drag');var dx=e.clientX-x0,b=Math.round(s0/tr.clientWidth);tr.style.scrollSnapType='';go(dx<-40?Math.min(n-1,b+1):dx>40?Math.max(0,b-1):Math.round(tr.scrollLeft/tr.clientWidth))});
+  paint(0);
+});
+</script>
+</body>
+</html>
